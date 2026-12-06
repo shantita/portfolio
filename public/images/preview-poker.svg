@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Pratinjau kartu Poker 5-Card Draw">
+  <rect width="800" height="500" fill="#F3F1EC"/>
+  <g>
+    <g transform="translate(150 130) rotate(-12)">
+      <rect width="140" height="196" rx="10" fill="#FFFFFF" stroke="#D8D4CB"/>
+      <text x="16" y="38" font-family="Georgia, serif" font-size="26" fill="#141414">A</text>
+      <text x="16" y="62" font-family="Georgia, serif" font-size="20" fill="#B03A2E">♥</text>
+    </g>
+    <g transform="translate(250 110) rotate(-4)">
+      <rect width="140" height="196" rx="10" fill="#FFFFFF" stroke="#D8D4CB"/>
+      <text x="16" y="38" font-family="Georgia, serif" font-size="26" fill="#141414">10</text>
+      <text x="16" y="62" font-family="Georgia, serif" font-size="20" fill="#B03A2E">♥</text>
+    </g>
+    <g transform="translate(350 108) rotate(5)">
+      <rect width="140" height="196" rx="10" fill="#FFFFFF" stroke="#D8D4CB"/>
+      <text x="16" y="38" font-family="Georgia, serif" font-size="26" fill="#141414">K</text>
+      <text x="16" y="62" font-family="Georgia, serif" font-size="20" fill="#B03A2E">♥</text>
+    </g>
+    <g transform="translate(452 116) rotate(13)">
+      <rect width="140" height="196" rx="10" fill="#FFFFFF" stroke="#D8D4CB"/>
+      <text x="16" y="38" font-family="Georgia, serif" font-size="26" fill="#141414">Q</text>
+      <text x="16" y="62" font-family="Georgia, serif" font-size="20" fill="#B03A2E">♥</text>
+    </g>
+    <g transform="translate(552 132) rotate(21)">
+      <rect width="140" height="196" rx="10" fill="#FFFFFF" stroke="#D8D4CB"/>
+      <text x="16" y="38" font-family="Georgia, serif" font-size="26" fill="#141414">J</text>
+      <text x="16" y="62" font-family="Georgia, serif" font-size="20" fill="#B03A2E">♥</text>
+    </g>
+  </g>
+  <text x="150" y="404" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#141414">ROYAL FLUSH</text>
+  <text x="150" y="428" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#6E6B65">Python · Tkinter · 17 unit test</text>
+</svg>
