@@ -4,36 +4,69 @@ import { useEffect, useRef, useState } from "react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 
-const otherProjects = [
+const projects = [
+  {
+    id: "01",
+    title: "BudCat",
+    category: "Web Application · Manajemen Anggaran",
+    description:
+      "Aplikasi pengelola anggaran bulanan mahasiswa dengan autentikasi, pencatatan transaksi, serta perhitungan batas belanja harian otomatis.",
+    tags: ["Next.js", "TypeScript", "Prisma", "MySQL"],
+    preview: "/images/budcat-dashboard.jpg",
+    isSvg: false,
+    span: "half",
+    links: [
+      { label: "Buka demo ↗", href: "https://budcat.vercel.app/" },
+      { label: "GitHub ↗", href: "https://github.com/shantita/tugas-rpl" },
+    ],
+  },
   {
     id: "02",
-    title: "LockIn",
-    category: "Sistem informasi · Full-stack",
+    title: "Sunyi Yang Diusik",
+    category: "Proyek Sosial Kewarganegaraan · Blog",
     description:
-      "Sistem penyewaan loker kampus: alur transaksi, pengelolaan data, dan antarmuka dalam satu aplikasi tanpa framework.",
-    tags: ["HTML", "CSS", "JavaScript", "PHP PDO", "MySQL"],
-    href: "https://github.com/shantita/LockIn",
-    preview: "/images/preview-lockin.svg",
+      "Kontribusi dalam tim kelompok sebagai pembuat blog jurnal budaya & ruang publik mengenai penghormatan Hari Raya Nyepi dan perspektif hukumnya di ruang digital.",
+    tags: ["Next.js", "Blog", "Editorial", "Riset Kelompok"],
+    preview: "/images/preview-sunyi.svg",
+    isSvg: true,
+    span: "half",
+    links: [{ label: "Buka blog ↗", href: "https://blog-sunyi-yang-di-usik.vercel.app/" }],
   },
   {
     id: "03",
-    title: "Poker 5-Card Draw",
-    category: "Pemrograman berorientasi objek",
+    title: "LockIn",
+    category: "Sistem Informasi · Full-stack",
     description:
-      "Game dua pemain sebagai latihan pemodelan objek, aturan permainan, GUI, dan pengujian unit.",
-    tags: ["Python", "Tkinter", "17 unit tests"],
-    href: "https://github.com/shantita/poker-5-card-draw",
-    preview: "/images/preview-poker.svg",
+      "Sistem penyewaan loker kampus: alur transaksi, pengelolaan data, dan antarmuka dalam satu aplikasi tanpa framework.",
+    tags: ["HTML", "CSS", "JavaScript", "PHP PDO", "MySQL"],
+    preview: "/images/preview-lockin.svg",
+    isSvg: true,
+    span: "third",
+    links: [{ label: "GitHub ↗", href: "https://github.com/shantita/LockIn" }],
   },
   {
     id: "04",
+    title: "Poker 5-Card Draw",
+    category: "Pemrograman Berorientasi Objek",
+    description:
+      "Game dua pemain sebagai latihan pemodelan objek, aturan permainan, GUI, dan pengujian unit.",
+    tags: ["Python", "Tkinter", "17 unit tests"],
+    preview: "/images/preview-poker.svg",
+    isSvg: true,
+    span: "third",
+    links: [{ label: "GitHub ↗", href: "https://github.com/shantita/poker-5-card-draw" }],
+  },
+  {
+    id: "05",
     title: "Toko Buah Hash Table",
-    category: "Struktur data · Java",
+    category: "Struktur Data · Java",
     description:
       "Simulator hash table dengan separate chaining, pola desain, dan penyimpanan SQLite.",
     tags: ["Java", "JavaFX", "SQLite"],
-    href: "https://github.com/shantita/toko-buah-hash-table",
     preview: "/images/preview-tokobuah.svg",
+    isSvg: true,
+    span: "third",
+    links: [{ label: "GitHub ↗", href: "https://github.com/shantita/toko-buah-hash-table" }],
   },
 ];
 
@@ -318,91 +351,26 @@ export default function Home() {
       <section className="section-wrap" id="proyek" aria-labelledby="proyek-title">
         <div className="section-head" data-reveal>
           <div>
-            <p className="section-index">01 / Technical Projects</p>
+            <p className="section-index">01 / Selected Projects</p>
             <h2 id="proyek-title">
-              Proyek yang <span className="serif-italic">jalan</span>, bukan sekadar tampil.
+              Proyek untuk <span className="serif-italic">belajar</span> dan berkontribusi.
             </h2>
           </div>
           <p>
-            Empat repo kampus. Satu dijelaskan sampai dalam karena dipakai orang lain, tiga sisanya ringkas:
-            fokus pada konsep yang dilatih, bukan klaim produk.
+            Kumpulan proyek web, sistem informasi, struktur data, dan blog proyek sosial yang saya bangun
+            bersama tim selama perkuliahan.
           </p>
         </div>
 
         <div className="projects-grid">
-          <article className="project-card project-card--featured" data-reveal>
-            <div className="project-media">
-              <img
-                src="/images/budcat-dashboard.jpg"
-                alt="Dashboard BudCat menampilkan Daily Spending Limit, total pemasukan, pengeluaran, dan sisa anggaran"
-              />
-            </div>
-            <div className="project-body">
-              <div className="project-top">
-                <span className="project-cat">Tugas Besar Rekayasa Perangkat Lunak</span>
-                <span className="project-num">01</span>
-              </div>
-              <h3>BudCat — pengelola anggaran bulanan mahasiswa</h3>
-              <p className="project-desc">
-                Bukan demo tampilan: ada autentikasi, basis data, perhitungan, dan laporan yang benar-benar
-                jalan. Uang saku datang sebulan sekali, pengeluaran kecil jarang dicatat, dan total saldo saja
-                tidak cukup untuk memutuskan boleh belanja hari ini atau tidak.
-              </p>
-
-              <div className="budcat-pillars">
-                <div className="budcat-pillar">
-                  <span>01 / MASALAH</span>
-                  <b>Uang terasa menipis</b>
-                  <p>Baru sadar saat masih banyak hari tersisa.</p>
-                </div>
-                <div className="budcat-pillar">
-                  <span>02 / KEPUTUSAN</span>
-                  <b>Daily Spending Limit</b>
-                  <p>Sisa anggaran dibagi sisa hari, dibulatkan ke bawah.</p>
-                </div>
-                <div className="budcat-pillar">
-                  <span>03 / HASIL</span>
-                  <b>Dua tipe, empat status</b>
-                  <p>Aman, perlu perhatian, mendekati batas, melewati batas.</p>
-                </div>
-              </div>
-
-              <div className="budcat-formula">
-                <b>Sisa anggaran</b> = total anggaran − total pengeluaran
-                <br />
-                <b>Sisa hari</b> = hari terakhir bulan − hari ini + 1
-                <br />
-                <b>Batas harian</b> = floor(sisa anggaran / sisa hari)
-              </div>
-
-              <div className="tag-list">
-                {["Next.js", "TypeScript", "Prisma", "MySQL", "REST API"].map((t) => (
-                  <span className="tag" key={t}>
-                    {t}
-                  </span>
-                ))}
-              </div>
-
-              <div className="project-links">
-                <a className="inline-link" href="https://budcat.vercel.app/" target="_blank" rel="noreferrer">
-                  Buka demo ↗
-                </a>
-                <a
-                  className="inline-link"
-                  href="https://github.com/shantita/tugas-rpl"
-                  target="_blank"
-                  rel="noreferrer"
-                >
-                  Repo GitHub ↗
-                </a>
-              </div>
-            </div>
-          </article>
-
-          {otherProjects.map((p) => (
-            <article className="project-card" key={p.id} data-reveal>
+          {projects.map((p) => (
+            <article className={`project-card project-card--${p.span}`} key={p.id} data-reveal>
               <div className="project-media">
-                <img className="project-preview-svg" src={p.preview} alt={`Pratinjau antarmuka ${p.title}`} />
+                <img
+                  className={p.isSvg ? "project-preview-svg" : undefined}
+                  src={p.preview}
+                  alt={`Pratinjau ${p.title}`}
+                />
               </div>
               <div className="project-body">
                 <div className="project-top">
@@ -419,9 +387,17 @@ export default function Home() {
                   ))}
                 </div>
                 <div className="project-links">
-                  <a className="inline-link" href={p.href} target="_blank" rel="noreferrer">
-                    GitHub ↗
-                  </a>
+                  {p.links.map((link) => (
+                    <a
+                      className="inline-link"
+                      key={link.href}
+                      href={link.href}
+                      target="_blank"
+                      rel="noreferrer"
+                    >
+                      {link.label}
+                    </a>
+                  ))}
                 </div>
               </div>
             </article>

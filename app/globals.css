@@ -358,8 +358,16 @@ button {
 /* 2. Technical Projects */
 .projects-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(6, minmax(0, 1fr));
   gap: var(--s-6);
+}
+
+.project-card--half {
+  grid-column: span 3;
+}
+
+.project-card--third {
+  grid-column: span 2;
 }
 
 .project-card {
@@ -1028,11 +1036,15 @@ button {
   .hero-intro-strip,
   .section-head,
   .projects-grid,
-  .budcat-pillars,
   .org-scrolly,
   .skills-grid,
   .finale-box {
     grid-template-columns: 1fr;
+  }
+
+  .project-card--half,
+  .project-card--third {
+    grid-column: span 1;
   }
 
   .org-sticky {
