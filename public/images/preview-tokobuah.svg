@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Pratinjau hash table Toko Buah">
-  <rect width="800" height="500" fill="#FFFFFF"/>
-  <text x="40" y="60" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#141414">HASH TABLE · SEPARATE CHAINING</text>
-  <g stroke="#D8D4CB" fill="none">
+  <rect width="800" height="500" fill="#16161A"/>
+  <text x="40" y="60" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#F5F1E8">HASH TABLE · SEPARATE CHAINING</text>
+  <g stroke="#2E2E36" fill="none">
     <rect x="40" y="92" width="140" height="46"/>
     <rect x="40" y="152" width="140" height="46"/>
     <rect x="40" y="212" width="140" height="46"/>
@@ -9,7 +9,7 @@
     <rect x="40" y="332" width="140" height="46"/>
     <rect x="40" y="392" width="140" height="46"/>
   </g>
-  <g font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#6E6B65">
+  <g font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#918C82">
     <text x="54" y="121">bucket[0]</text>
     <text x="54" y="181">bucket[1]</text>
     <text x="54" y="241">bucket[2]</text>
@@ -17,27 +17,27 @@
     <text x="54" y="361">bucket[4]</text>
     <text x="54" y="421">bucket[5]</text>
   </g>
-  <g fill="#F3F1EC" stroke="#D8D4CB">
+  <g fill="#1D1D22" stroke="#2E2E36">
     <rect x="220" y="92" width="150" height="46" rx="4"/>
     <rect x="392" y="92" width="150" height="46" rx="4"/>
     <rect x="220" y="212" width="150" height="46" rx="4"/>
     <rect x="220" y="332" width="150" height="46" rx="4"/>
     <rect x="392" y="332" width="150" height="46" rx="4"/>
   </g>
-  <g font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#141414">
+  <g font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#F5F1E8">
     <text x="236" y="120">Apel · 12.000</text>
     <text x="408" y="120">Anggur · 45.000</text>
     <text x="236" y="240">Mangga · 18.000</text>
     <text x="236" y="360">Jeruk · 15.000</text>
     <text x="408" y="360">Semangka · 25.000</text>
   </g>
-  <g stroke="#B9B6AE" fill="none">
+  <g stroke="#3A3A42" fill="none">
     <line x1="180" y1="115" x2="220" y2="115"/>
     <line x1="370" y1="115" x2="392" y2="115"/>
     <line x1="180" y1="235" x2="220" y2="235"/>
     <line x1="180" y1="355" x2="220" y2="355"/>
     <line x1="370" y1="355" x2="392" y2="355"/>
   </g>
-  <text x="600" y="240" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#6E6B65">Java · JavaFX</text>
-  <text x="600" y="264" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#6E6B65">SQLite</text>
+  <text x="600" y="240" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#918C82">Java · JavaFX</text>
+  <text x="600" y="264" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#918C82">SQLite</text>
 </svg>

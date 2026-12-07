@@ -1,31 +1,31 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" fill="none">
-  <rect width="640" height="400" fill="#F3F1EC"/>
-  <rect x="36" y="36" width="568" height="328" rx="12" fill="#FFFFFF" stroke="#E2DFD7"/>
-  <rect x="36" y="36" width="568" height="44" rx="12" fill="#FAF9F6"/>
-  <line x1="36" y1="80" x2="604" y2="80" stroke="#E2DFD7"/>
-  <circle cx="62" cy="58" r="5" fill="#D8D4CB"/>
-  <circle cx="80" cy="58" r="5" fill="#D8D4CB"/>
-  <circle cx="98" cy="58" r="5" fill="#D8D4CB"/>
-  <text x="126" y="62" font-family="monospace" font-size="11" fill="#78756E">blog-sunyi-yang-di-usik.vercel.app</text>
-  <rect x="64" y="106" width="150" height="22" rx="11" fill="#F3F1EC" stroke="#E2DFD7"/>
-  <text x="78" y="121" font-family="monospace" font-size="10" fill="#5C5A55">JURNAL BUDAYA &amp; PUBLIK</text>
-  <text x="64" y="168" font-family="Georgia, serif" font-style="italic" font-size="34" fill="#141414">Sunyi Yang Diusik</text>
-  <text x="64" y="196" font-family="sans-serif" font-size="13" fill="#5C5A55">Ketika keheningan sakral Nyepi berhadapan dengan ruang digital.</text>
-  <line x1="64" y1="222" x2="576" y2="222" stroke="#ECE9E1"/>
-  <rect x="64" y="244" width="114" height="92" rx="8" fill="#FAF9F6" stroke="#E2DFD7"/>
-  <text x="78" y="268" font-family="monospace" font-size="11" fill="#78756E">01</text>
-  <text x="78" y="294" font-family="sans-serif" font-weight="600" font-size="13" fill="#141414">Amati Geni</text>
-  <text x="78" y="314" font-family="sans-serif" font-size="11" fill="#78756E">Tanpa api</text>
-  <rect x="194" y="244" width="114" height="92" rx="8" fill="#FAF9F6" stroke="#E2DFD7"/>
-  <text x="208" y="268" font-family="monospace" font-size="11" fill="#78756E">02</text>
-  <text x="208" y="294" font-family="sans-serif" font-weight="600" font-size="13" fill="#141414">Amati Karya</text>
-  <text x="208" y="314" font-family="sans-serif" font-size="11" fill="#78756E">Tanpa kerja</text>
-  <rect x="324" y="244" width="118" height="92" rx="8" fill="#FAF9F6" stroke="#E2DFD7"/>
-  <text x="338" y="268" font-family="monospace" font-size="11" fill="#78756E">03</text>
-  <text x="338" y="294" font-family="sans-serif" font-weight="600" font-size="13" fill="#141414">Amati Lelungan</text>
-  <text x="338" y="314" font-family="sans-serif" font-size="11" fill="#78756E">Tanpa jalan</text>
-  <rect x="458" y="244" width="118" height="92" rx="8" fill="#141414"/>
-  <text x="472" y="268" font-family="monospace" font-size="11" fill="#A8A49B">04</text>
-  <text x="472" y="294" font-family="sans-serif" font-weight="600" font-size="13" fill="#FAF9F6">Blog &amp; Riset</text>
-  <text x="472" y="314" font-family="sans-serif" font-size="11" fill="#D8D4CB">Kontribusi tim</text>
+  <rect width="640" height="400" fill="#16161A"/>
+  <rect x="36" y="36" width="568" height="328" rx="12" fill="#0E0E10" stroke="#2E2E36"/>
+  <rect x="36" y="36" width="568" height="44" rx="12" fill="#1D1D22"/>
+  <line x1="36" y1="80" x2="604" y2="80" stroke="#2E2E36"/>
+  <circle cx="62" cy="58" r="5" fill="#3A3A42"/>
+  <circle cx="80" cy="58" r="5" fill="#3A3A42"/>
+  <circle cx="98" cy="58" r="5" fill="#3A3A42"/>
+  <text x="126" y="62" font-family="monospace" font-size="11" fill="#918C82">blog-sunyi-yang-di-usik.vercel.app</text>
+  <rect x="64" y="106" width="150" height="22" rx="11" fill="#1D1D22" stroke="#2E2E36"/>
+  <text x="78" y="121" font-family="monospace" font-size="10" fill="#C9C4B8">JURNAL BUDAYA &amp; PUBLIK</text>
+  <text x="64" y="168" font-family="Georgia, serif" font-style="italic" font-size="34" fill="#F5F1E8">Sunyi Yang Diusik</text>
+  <text x="64" y="196" font-family="sans-serif" font-size="13" fill="#918C82">Ketika keheningan sakral Nyepi berhadapan dengan ruang digital.</text>
+  <line x1="64" y1="222" x2="576" y2="222" stroke="#2E2E36"/>
+  <rect x="64" y="244" width="114" height="92" rx="8" fill="#1D1D22" stroke="#2E2E36"/>
+  <text x="78" y="268" font-family="monospace" font-size="11" fill="#918C82">01</text>
+  <text x="78" y="294" font-family="sans-serif" font-weight="600" font-size="13" fill="#F5F1E8">Amati Geni</text>
+  <text x="78" y="314" font-family="sans-serif" font-size="11" fill="#918C82">Tanpa api</text>
+  <rect x="194" y="244" width="114" height="92" rx="8" fill="#1D1D22" stroke="#2E2E36"/>
+  <text x="208" y="268" font-family="monospace" font-size="11" fill="#918C82">02</text>
+  <text x="208" y="294" font-family="sans-serif" font-weight="600" font-size="13" fill="#F5F1E8">Amati Karya</text>
+  <text x="208" y="314" font-family="sans-serif" font-size="11" fill="#918C82">Tanpa kerja</text>
+  <rect x="324" y="244" width="118" height="92" rx="8" fill="#1D1D22" stroke="#2E2E36"/>
+  <text x="338" y="268" font-family="monospace" font-size="11" fill="#918C82">03</text>
+  <text x="338" y="294" font-family="sans-serif" font-weight="600" font-size="13" fill="#F5F1E8">Amati Lelungan</text>
+  <text x="338" y="314" font-family="sans-serif" font-size="11" fill="#918C82">Tanpa jalan</text>
+  <rect x="458" y="244" width="118" height="92" rx="8" fill="#E8B44A"/>
+  <text x="472" y="268" font-family="monospace" font-size="11" fill="#5A4212">04</text>
+  <text x="472" y="294" font-family="sans-serif" font-weight="600" font-size="13" fill="#0E0E10">Blog &amp; Riset</text>
+  <text x="472" y="314" font-family="sans-serif" font-size="11" fill="#4A370F">Kontribusi tim</text>
 </svg>

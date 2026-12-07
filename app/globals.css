@@ -1,16 +1,18 @@
 @import "tailwindcss";
 
 :root {
-  --bg: #FAF9F6;
-  --surface: #FFFFFF;
-  --surface-alt: #F3F1EC;
-  --text: #141414;
-  --text-secondary: #43413C;
-  --text-muted: #6E6B65;
-  --line: rgba(20, 20, 20, 0.12);
-  --line-strong: rgba(20, 20, 20, 0.24);
-  --accent: #141414;
-  --accent-soft: #ECE9E1;
+  --bg: #0E0E10;
+  --surface: #16161A;
+  --surface-alt: #1D1D22;
+  --text: #F5F1E8;
+  --text-secondary: #C9C4B8;
+  --text-muted: #918C82;
+  --line: rgba(245, 241, 232, 0.12);
+  --line-strong: rgba(245, 241, 232, 0.26);
+  --accent: #E8B44A;
+  --accent-soft: rgba(232, 180, 74, 0.14);
+  --accent-ink: #0E0E10;
+  --shadow-soft: 0 20px 44px rgba(0, 0, 0, 0.5);
 
   --s-1: 4px;
   --s-2: 8px;
@@ -64,8 +66,8 @@ button {
   left: var(--s-2);
   z-index: 80;
   padding: var(--s-2) var(--s-4);
-  background: var(--text);
-  color: var(--bg);
+  background: var(--accent);
+  color: var(--accent-ink);
   font-size: 13px;
   transform: translateY(-160%);
 }
@@ -85,9 +87,43 @@ button {
   font-family: var(--font-mono), monospace;
   font-size: 12px;
   font-variant-numeric: tabular-nums;
-  letter-spacing: 0.06em;
+  letter-spacing: 0.08em;
+  color: var(--accent);
+  text-transform: uppercase;
+}
+
+/* Summary cards (presentation quick read) */
+.hero-stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--s-3);
+  margin-top: var(--s-8);
+}
+
+.hero-stat {
+  padding: var(--s-4);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  display: grid;
+  gap: 2px;
+}
+
+.hero-stat b {
+  font-size: 26px;
+  font-weight: 500;
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+  color: var(--accent);
+  font-variant-numeric: tabular-nums;
+}
+
+.hero-stat span {
+  font-family: var(--font-mono), monospace;
+  font-size: 11px;
   color: var(--text-muted);
   text-transform: uppercase;
+  letter-spacing: 0.04em;
 }
 
 /* Header */
@@ -95,9 +131,20 @@ button {
   position: sticky;
   top: 0;
   z-index: 40;
-  background: rgba(250, 249, 246, 0.92);
-  backdrop-filter: blur(8px);
+  background: rgba(14, 14, 16, 0.86);
+  backdrop-filter: blur(10px);
   border-bottom: 1px solid var(--line);
+}
+
+.scroll-progress {
+  position: absolute;
+  left: 0;
+  bottom: -1px;
+  height: 2px;
+  width: 100%;
+  transform: scaleX(0);
+  transform-origin: 0 50%;
+  background: var(--accent);
 }
 
 .topbar-inner {
@@ -148,15 +195,16 @@ button {
 }
 
 .nav-contact:hover {
-  background: var(--text);
-  color: var(--bg);
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--accent-ink);
 }
 
 /* Container */
 .section-wrap {
   max-width: var(--max-w);
   margin: 0 auto;
-  padding: var(--s-24) var(--s-8);
+  padding: var(--s-16) var(--s-8);
   border-bottom: 1px solid var(--line);
 }
 
@@ -165,7 +213,7 @@ button {
   grid-template-columns: 1.1fr 0.9fr;
   gap: var(--s-8);
   align-items: end;
-  margin-bottom: var(--s-12);
+  margin-bottom: var(--s-8);
 }
 
 .section-head h2 {
@@ -187,7 +235,7 @@ button {
 .hero {
   max-width: var(--max-w);
   margin: 0 auto;
-  padding: var(--s-16) var(--s-8) var(--s-24);
+  padding: var(--s-16) var(--s-8) var(--s-16);
   border-bottom: 1px solid var(--line);
 }
 
@@ -210,14 +258,14 @@ button {
   font-family: var(--font-mono), monospace;
   font-size: 12px;
   letter-spacing: 0.05em;
-  color: var(--text-muted);
+  color: var(--accent);
 }
 
 .hero-dot {
   width: 4px;
   height: 4px;
   border-radius: 50%;
-  background: var(--text-muted);
+  background: var(--accent);
 }
 
 .hero-title {
@@ -259,17 +307,18 @@ button {
   align-items: center;
   gap: var(--s-2);
   padding: var(--s-3) var(--s-6);
-  background: var(--text);
-  color: var(--bg);
-  border: 1px solid var(--text);
+  background: var(--accent);
+  color: var(--accent-ink);
+  border: 1px solid var(--accent);
   border-radius: 999px;
   font-size: 14px;
   font-weight: 500;
-  transition: opacity 0.18s ease;
+  transition: transform 0.18s ease, opacity 0.18s ease;
 }
 
 .btn-primary:hover {
-  opacity: 0.86;
+  transform: translateY(-1px);
+  opacity: 0.92;
 }
 
 .btn-outline {
@@ -327,8 +376,8 @@ button {
 }
 
 .hero-intro-strip {
-  margin-top: var(--s-16);
-  padding-top: var(--s-8);
+  margin-top: var(--s-12);
+  padding-top: var(--s-6);
   border-top: 1px solid var(--line);
   display: grid;
   grid-template-columns: 0.9fr 1.1fr;
@@ -489,7 +538,7 @@ button {
 .budcat-formula {
   padding: var(--s-3) var(--s-4);
   background: var(--surface-alt);
-  border-left: 2px solid var(--text);
+  border-left: 2px solid var(--accent);
   font-family: var(--font-mono), monospace;
   font-size: 12px;
   line-height: 1.8;
@@ -653,8 +702,12 @@ button {
 }
 
 .org-progress-dot.is-active {
-  background: var(--text);
-  color: var(--bg);
+  background: var(--accent);
+  color: var(--accent-ink);
+}
+
+.org-progress-dot.is-active span {
+  opacity: 0.8;
 }
 
 .org-steps {
@@ -663,14 +716,15 @@ button {
 }
 
 .org-step {
-  min-height: 44vh;
+  min-height: 340px;
   padding: var(--s-8);
   background: var(--surface);
   border: 1px solid var(--line);
   border-radius: 14px;
   display: flex;
   flex-direction: column;
-  justify-content: center;
+  justify-content: flex-start;
+  gap: var(--s-4);
   opacity: 0.58;
   transition: opacity 0.35s ease, border-color 0.35s ease, box-shadow 0.35s ease;
 }
@@ -828,7 +882,7 @@ button {
   position: fixed;
   inset: 0;
   z-index: 90;
-  background: rgba(20, 20, 20, 0.88);
+  background: rgba(7, 7, 10, 0.92);
   backdrop-filter: blur(6px);
   display: flex;
   align-items: center;
@@ -881,7 +935,7 @@ button {
 }
 
 .lightbox-media {
-  background: #141414;
+  background: #07070A;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -1005,9 +1059,9 @@ button {
   align-items: center;
   gap: var(--s-2);
   padding: var(--s-3) var(--s-6);
-  background: var(--text);
-  color: var(--bg);
-  border: 1px solid var(--text);
+  background: var(--accent);
+  color: var(--accent-ink);
+  border: 1px solid var(--accent);
   border-radius: 999px;
   font-size: 14px;
   font-weight: 500;
@@ -1017,6 +1071,7 @@ button {
 .copy-btn[data-copied="true"] {
   background: var(--surface);
   color: var(--text);
+  border-color: var(--line-strong);
 }
 
 .finale-bottom {
@@ -1059,6 +1114,10 @@ button {
   .hero-photo-wrap {
     justify-self: start;
     max-width: 280px;
+  }
+
+  .hero-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
   .collage-grid {

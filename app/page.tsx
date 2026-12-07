@@ -190,6 +190,17 @@ export default function Home() {
     const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
     const ctx = gsap.context(() => {
+      gsap.to(".scroll-progress", {
+        scaleX: 1,
+        ease: "none",
+        scrollTrigger: {
+          trigger: document.documentElement,
+          start: "top top",
+          end: "bottom bottom",
+          scrub: 0.3,
+        },
+      });
+
       gsap.utils.toArray<HTMLElement>("[data-org-step]").forEach((el, idx) => {
         ScrollTrigger.create({
           trigger: el,
@@ -266,6 +277,7 @@ export default function Home() {
             GitHub ↗
           </a>
         </div>
+        <div className="scroll-progress" aria-hidden="true" />
       </header>
 
       {/* HERO */}
@@ -310,6 +322,25 @@ export default function Home() {
               <a className="btn-outline" href="#organisasi">
                 Perjalanan organisasi
               </a>
+            </div>
+
+            <div className="hero-stats" data-hero-meta>
+              <div className="hero-stat">
+                <b>05</b>
+                <span>Proyek</span>
+              </div>
+              <div className="hero-stat">
+                <b>02</b>
+                <span>Organisasi</span>
+              </div>
+              <div className="hero-stat">
+                <b>03</b>
+                <span>Seminar</span>
+              </div>
+              <div className="hero-stat">
+                <b>2025</b>
+                <span>Angkatan</span>
+              </div>
             </div>
           </div>
 

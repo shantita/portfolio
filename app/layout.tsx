@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { DM_Mono, DM_Sans, Instrument_Serif } from "next/font/google";
 import "./globals.css";
 
@@ -27,6 +27,10 @@ export const metadata: Metadata = {
     "Portofolio editorial Shantita Prometta, mahasiswa Informatika Universitas Pradita — proyek teknis, organisasi, dan dokumentasi.",
 };
 
+export const viewport: Viewport = {
+  themeColor: "#0E0E10",
+};
+
 export default function RootLayout({
   children,
 }: Readonly<{
@@ -37,12 +41,7 @@ export default function RootLayout({
       lang="id"
       className={`${dmSans.variable} ${instrumentSerif.variable} ${dmMono.variable}`}
     >
-      <body>
-        <a className="skip-link" href="#proyek">
-          Lewati navigasi
-        </a>
-        {children}
-      </body>
+      <body>{children}</body>
     </html>
   );
 }
