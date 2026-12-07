@@ -601,14 +601,21 @@ export default function Home() {
               Untuk kesempatan belajar dan diskusi seputar Informatika.
             </p>
             <div className="finale-actions">
-              <a className="btn-primary" href="https://github.com/shantita" target="_blank" rel="noreferrer">
+              <a className="btn-primary" href="mailto:shantitapro@gmail.com">
+                Kirim email
+              </a>
+              <a className="btn-outline" href="https://github.com/shantita" target="_blank" rel="noreferrer">
                 Kunjungi GitHub ↗
               </a>
             </div>
           </div>
           <div>
-            <p className="section-index">Lokasi</p>
+            <p className="section-index">Kontak</p>
             <p className="finale-copy" style={{ marginTop: "var(--s-3)" }}>
+              <a className="finale-email" href="mailto:shantitapro@gmail.com">
+                shantitapro@gmail.com
+              </a>
+              <br />
               Universitas Pradita, Tangerang
               <br />
               Informatika, Angkatan 2025
