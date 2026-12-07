@@ -8,9 +8,9 @@ const projects = [
   {
     id: "01",
     title: "BudCat",
-    category: "Web Application · Manajemen Anggaran",
+    category: "Aplikasi web, manajemen anggaran",
     description:
-      "Aplikasi pengelola anggaran bulanan mahasiswa dengan autentikasi, pencatatan transaksi, serta perhitungan batas belanja harian otomatis.",
+      "Pencatat pengeluaran mahasiswa. Autentikasi, riwayat transaksi, dan batas belanja harian yang dihitung otomatis.",
     tags: ["Next.js", "TypeScript", "Prisma", "MySQL"],
     preview: "/images/budcat-dashboard.jpg",
     isSvg: false,
@@ -23,10 +23,10 @@ const projects = [
   {
     id: "02",
     title: "Sunyi Yang Diusik",
-    category: "Proyek Sosial Kewarganegaraan · Blog",
+    category: "Blog kelompok, proyek sosial",
     description:
-      "Kontribusi dalam tim kelompok sebagai pembuat blog jurnal budaya & ruang publik mengenai penghormatan Hari Raya Nyepi dan perspektif hukumnya di ruang digital.",
-    tags: ["Next.js", "Blog", "Editorial", "Riset Kelompok"],
+      "Peran saya membangun blognya. Jurnal budaya dan ruang publik soal Nyepi, dari sisi hukum dan hak digital.",
+    tags: ["Next.js", "Blog", "Editorial", "Riset"],
     preview: "/images/preview-sunyi.svg",
     isSvg: true,
     span: "half",
@@ -35,9 +35,9 @@ const projects = [
   {
     id: "03",
     title: "LockIn",
-    category: "Sistem Informasi · Full-stack",
+    category: "Sistem informasi, full-stack",
     description:
-      "Sistem penyewaan loker kampus: alur transaksi, pengelolaan data, dan antarmuka dalam satu aplikasi tanpa framework.",
+      "Sewa loker kampus: alur transaksi, data, dan antarmuka. Ditulis tanpa framework.",
     tags: ["HTML", "CSS", "JavaScript", "PHP PDO", "MySQL"],
     preview: "/images/preview-lockin.svg",
     isSvg: true,
@@ -47,10 +47,9 @@ const projects = [
   {
     id: "04",
     title: "Poker 5-Card Draw",
-    category: "Pemrograman Berorientasi Objek",
-    description:
-      "Game dua pemain sebagai latihan pemodelan objek, aturan permainan, GUI, dan pengujian unit.",
-    tags: ["Python", "Tkinter", "17 unit tests"],
+    category: "Pemrograman berorientasi objek",
+    description: "Game dua pemain. Latihan pemodelan kelas, aturan permainan, dan pengujian unit.",
+    tags: ["Python", "Tkinter", "17 unit test"],
     preview: "/images/preview-poker.svg",
     isSvg: true,
     span: "third",
@@ -59,9 +58,8 @@ const projects = [
   {
     id: "05",
     title: "Toko Buah Hash Table",
-    category: "Struktur Data · Java",
-    description:
-      "Simulator hash table dengan separate chaining, pola desain, dan penyimpanan SQLite.",
+    category: "Struktur data, Java",
+    description: "Simulator hash table dengan separate chaining dan penyimpanan SQLite.",
     tags: ["Java", "JavaFX", "SQLite"],
     preview: "/images/preview-tokobuah.svg",
     isSvg: true,
@@ -73,35 +71,35 @@ const projects = [
 const organizations = [
   {
     index: "01",
-    period: "2025 — 2026",
+    period: "2025/2026",
     org: "HIMTIKA",
     role: "Public Relation",
     full: "Himpunan Mahasiswa Informatika",
     image: "/images/himtika-group.jpg",
     pos: "center 32%",
-    caption: "Kepengurusan HIMTIKA · Public Relation",
+    caption: "Kepengurusan HIMTIKA, Public Relation",
     description:
-      "Menjaga komunikasi himpunan ke luar: menyebarkan informasi acara, menjembatani panitia dengan peserta, dan memastikan pesan sampai ke audiens yang tepat.",
+      "Menjaga komunikasi himpunan ke luar. Menyebarkan info acara dan menjembatani panitia dengan peserta.",
     items: [
-      "Panitia 18th APNG Camp — 6–8 Februari 2026, Pradita University",
-      "Seminar GitHub Copilot Dev Days — 24 April 2026",
+      "Panitia 18th APNG Camp, 6-8 Februari 2026",
+      "Seminar GitHub Copilot Dev Days, 24 April 2026",
     ],
   },
   {
     index: "02",
-    period: "2025 — 2026",
+    period: "2025/2026",
     org: "CARAKADITA",
     role: "Koordinator Divisi Pelatihan",
     full: "Organisasi Kemahasiswaan Pradita",
     image: "/images/carakadita-sertijab.jpg",
     pos: "center 40%",
-    caption: "Serah Terima Jabatan · Koordinator Divisi Pelatihan",
+    caption: "Serah Terima Jabatan, Koordinator Divisi Pelatihan",
     description:
-      "Naik dari anggota Divisi Acara menjadi koordinator. Tugasnya menyusun materi dan alur pelatihan, lalu memastikan tiap program punya panitia, jadwal, dan target yang jelas.",
+      "Naik dari anggota Divisi Acara jadi koordinator. Menyusun materi pelatihan dan memastikan tiap program punya panitia, jadwal, dan target.",
     items: [
-      "2× Ketua Pelaksana seminar — Hands That Speak, Hearts That Listen & Speak Up, Stand Out",
-      "1× Wakil Ketua Pelaksana — R.O.I: Return on Identity",
-      "Anggota Divisi Acara — seminar Bytes, Bites, and Bussiness",
+      "2x Ketua Pelaksana seminar: Hands That Speak & Speak Up, Stand Out",
+      "1x Wakil Ketua Pelaksana: R.O.I Return on Identity",
+      "Anggota Divisi Acara: seminar Bytes, Bites, and Bussiness",
     ],
   },
 ];
@@ -109,14 +107,14 @@ const organizations = [
 const gallery = [
   {
     src: "/images/himtika-group.jpg",
-    title: "HIMTIKA — Public Relation",
+    title: "HIMTIKA, Public Relation",
     meta: "Kepengurusan",
     pos: "center 32%",
     span: "half",
   },
   {
     src: "/images/carakadita-sertijab.jpg",
-    title: "CARAKADITA — Serah Terima Jabatan",
+    title: "CARAKADITA, Serah Terima Jabatan",
     meta: "Koord. Pelatihan",
     pos: "center 40%",
     span: "half",
@@ -151,7 +149,7 @@ const gallery = [
   },
   {
     src: "/images/mentor-pkkmb.jpg",
-    title: "PKKMB 2026 — Mentor Prodi Informatika",
+    title: "PKKMB 2026, Mentor Prodi Informatika",
     meta: "Mentor · Pradita University",
     pos: "50% 78%",
     span: "half",
@@ -249,6 +247,44 @@ export default function Home() {
     };
   }, [lightbox]);
 
+  useEffect(() => {
+    const sections = ["home", "proyek", "organisasi", "skill", "kontak"];
+
+    const go = (dir: number) => {
+      const y = window.scrollY + window.innerHeight * 0.35;
+      let current = 0;
+      sections.forEach((id, i) => {
+        const el = document.getElementById(id);
+        if (el && el.offsetTop <= y) current = i;
+      });
+      const next = Math.min(sections.length - 1, Math.max(0, current + dir));
+      document.getElementById(sections[next])?.scrollIntoView({ behavior: "smooth", block: "start" });
+    };
+
+    const onKey = (e: KeyboardEvent) => {
+      if (lightbox !== null) return;
+      if (e.key === "ArrowDown" || e.key === "PageDown") {
+        e.preventDefault();
+        go(1);
+      }
+      if (e.key === "ArrowUp" || e.key === "PageUp") {
+        e.preventDefault();
+        go(-1);
+      }
+      if (e.key === "Home") {
+        e.preventDefault();
+        document.getElementById("home")?.scrollIntoView({ behavior: "smooth" });
+      }
+      if (e.key === "End") {
+        e.preventDefault();
+        document.getElementById("kontak")?.scrollIntoView({ behavior: "smooth" });
+      }
+    };
+
+    document.addEventListener("keydown", onKey);
+    return () => document.removeEventListener("keydown", onKey);
+  }, [lightbox]);
+
   const active = lightbox === null ? null : gallery[lightbox];
 
   return (
@@ -265,7 +301,7 @@ export default function Home() {
           <nav aria-label="Navigasi utama">
             <a href="#proyek">Proyek</a>
             <a href="#organisasi">Organisasi</a>
-            <a href="#skill">Skill</a>
+            <a href="#skill">Keterampilan</a>
             <a href="#kontak">Kontak</a>
           </nav>
           <a
@@ -285,34 +321,23 @@ export default function Home() {
         <div className="hero-grid">
           <div>
             <div className="hero-eyebrow" data-hero-meta>
-              <span className="hero-tag">INFORMATIKA</span>
-              <span className="hero-dot" />
-              <span className="hero-tag">UNIVERSITAS PRADITA</span>
-              <span className="hero-dot" />
-              <span className="hero-tag">ANGKATAN 2025</span>
+              <span className="hero-tag">Informatika, Universitas Pradita, angkatan 2025</span>
             </div>
 
             <h1 className="hero-title" id="hero-title">
               <span className="line-mask">
-                <span data-hero-line>
-                  Shantita <span className="serif-italic">Prometta</span>
-                </span>
+                <span data-hero-line>Shantita Prometta.</span>
               </span>
               <span className="line-mask">
-                <span data-hero-line>
-                  belajar <span className="serif-italic">memimpin</span>,
-                </span>
-              </span>
-              <span className="line-mask">
-                <span data-hero-line>
-                  lalu <span className="serif-italic">membangun</span>.
+                <span data-hero-line className="hero-role">
+                  Membangun web app dari tugas kuliah sampai dipakai harian.
                 </span>
               </span>
             </h1>
 
             <p className="hero-deck" data-hero-meta>
-              Mahasiswa Informatika yang mulai dari mengelola orang dan acara — HIMTIKA, CARAKADITA — lalu
-              mengubahnya menjadi sistem yang benar-benar bisa dipakai.
+              Lima proyek dari mata kuliah RPL, Pemrograman Web, PBO, dan Struktur Data.
+              BudCat sudah dipakai untuk mencatat pengeluaran harian.
             </p>
 
             <div className="hero-actions" data-hero-meta>
@@ -324,24 +349,6 @@ export default function Home() {
               </a>
             </div>
 
-            <div className="hero-stats" data-hero-meta>
-              <div className="hero-stat">
-                <b>05</b>
-                <span>Proyek</span>
-              </div>
-              <div className="hero-stat">
-                <b>02</b>
-                <span>Organisasi</span>
-              </div>
-              <div className="hero-stat">
-                <b>03</b>
-                <span>Seminar</span>
-              </div>
-              <div className="hero-stat">
-                <b>2025</b>
-                <span>Angkatan</span>
-              </div>
-            </div>
           </div>
 
           <div className="hero-photo-wrap" data-hero-photo>
@@ -354,25 +361,21 @@ export default function Home() {
               />
             </div>
             <div className="hero-photo-caption">
-              <span>PORTOFOLIO / 2026</span>
-              <span>01 — 04</span>
+              <span>Pradita University</span>
             </div>
           </div>
         </div>
 
         <div className="hero-intro-strip" data-reveal>
-          <h2>
-            Sebelum menulis kode, saya belajar <span className="serif-italic">mengurus orang</span>.
-          </h2>
+          <h2>Sebelum menulis kode, saya belajar mengurus orang.</h2>
           <div className="hero-intro-copy">
             <p>
-              Satu tahun terakhir saya habiskan di dua organisasi kampus: HIMTIKA sebagai Public Relation, lalu
-              CARAKADITA sebagai Koordinator Divisi Pelatihan. Di sana saya mengurus komunikasi, menyusun program,
-              dan memimpin tim pelaksana.
+              Satu tahun terakhir di dua organisasi kampus. HIMTIKA sebagai Public Relation,
+              CARAKADITA sebagai Koordinator Divisi Pelatihan.
             </p>
             <p>
-              Urutan cerita di halaman ini mengikuti urutan itu: proyek teknis yang bisa dilihat langsung,
-              organisasi yang membentuk cara kerja, lalu keterampilan yang menyertainya.
+              Urutan halaman ini mengikuti itu. Proyek yang bisa dilihat langsung, organisasi yang
+              membentuk cara kerja, lalu keterampilan yang menyertainya.
             </p>
           </div>
         </div>
@@ -382,14 +385,12 @@ export default function Home() {
       <section className="section-wrap" id="proyek" aria-labelledby="proyek-title">
         <div className="section-head" data-reveal>
           <div>
-            <p className="section-index">01 / Selected Projects</p>
-            <h2 id="proyek-title">
-              Proyek untuk <span className="serif-italic">belajar</span> dan berkontribusi.
-            </h2>
+            <p className="section-index">01 / Proyek</p>
+            <h2 id="proyek-title">Lima proyek, lima masalah berbeda.</h2>
           </div>
           <p>
-            Kumpulan proyek web, sistem informasi, struktur data, dan blog proyek sosial yang saya bangun
-            bersama tim selama perkuliahan.
+            Masing-masing menyelesaikan masalah berbeda. Yang paling jauh: BudCat, sudah dipakai
+            mencatat pengeluaran harian.
           </p>
         </div>
 
@@ -440,14 +441,12 @@ export default function Home() {
       <section className="section-wrap" id="organisasi" aria-labelledby="org-title">
         <div className="section-head" data-reveal>
           <div>
-            <p className="section-index">02 / Organizations &amp; Gallery</p>
-            <h2 id="org-title">
-              Dua organisasi, dua cara <span className="serif-italic">belajar memimpin</span>.
-            </h2>
+            <p className="section-index">02 / Organisasi</p>
+            <h2 id="org-title">Dua organisasi, dua cara belajar memimpin.</h2>
           </div>
           <p>
-            HIMTIKA mengajarkan menyampaikan pesan ke luar. CARAKADITA mengajarkan menyusun program dan
-            menanggung hasilnya.
+            HIMTIKA mengajarkan menyampaikan pesan ke luar. CARAKADITA mengajarkan menyusun program
+            dan menanggung hasilnya.
           </p>
         </div>
 
@@ -512,7 +511,7 @@ export default function Home() {
                   <span>{o.period}</span>
                 </div>
                 <h3>
-                  {o.role} — <span className="serif-italic">{o.org}</span>
+                  {o.role}, {o.org}
                 </h3>
                 <p>{o.description}</p>
                 <ul className="timeline-list">
@@ -526,10 +525,8 @@ export default function Home() {
         </div>
 
         <div className="gallery-head" data-reveal>
-          <h3>
-            Dokumentasi <span className="serif-italic">kegiatan</span>
-          </h3>
-          <span>KLIK FOTO UNTUK MEMPERBESAR</span>
+          <h3>Dokumentasi kegiatan</h3>
+          <span>Klik foto untuk memperbesar</span>
         </div>
 
         <div className="collage-grid">
@@ -558,20 +555,17 @@ export default function Home() {
       <section className="section-wrap" id="skill" aria-labelledby="skill-title">
         <div className="section-head" data-reveal>
           <div>
-            <p className="section-index">03 / Skills &amp; Rekam Jejak</p>
-            <h2 id="skill-title">
-              Yang saya pakai, yang saya <span className="serif-italic">bawa</span>.
-            </h2>
+            <p className="section-index">03 / Keterampilan</p>
+            <h2 id="skill-title">Alat kerja dan cara kerja.</h2>
           </div>
           <p>
-            Dua organisasi, tiga seminar yang saya pimpin, satu proyek yang saya selesaikan. Sisanya
-            sertifikasi dan magang yang memperluas cara kerja.
+            Yang saya pakai untuk membangun, dan yang saya bawa dari organisasi ke dalam tim teknis.
           </p>
         </div>
 
         <div className="skills-grid">
           <div className="skills-col" data-reveal>
-            <p className="section-index">Tech Stack</p>
+            <p className="section-index">Teknis</p>
             <h3>Perangkat kerja</h3>
             <ul className="skills-list">
               {techStack.map((s) => (
@@ -583,7 +577,7 @@ export default function Home() {
             </ul>
           </div>
           <div className="skills-col" data-reveal>
-            <p className="section-index">Soft Skills</p>
+            <p className="section-index">Non-teknis</p>
             <h3>Cara kerja</h3>
             <ul className="skills-list">
               {softSkills.map((s) => (
@@ -601,12 +595,8 @@ export default function Home() {
       <footer className="finale" id="kontak" data-reveal>
         <div className="finale-box">
           <div>
-            <p className="section-index">04 / Berikutnya</p>
-            <h2>
-              Yang saya pelajari di organisasi
-              <br />
-              ikut menentukan cara saya <span className="serif-italic">membangun</span>.
-            </h2>
+            <p className="section-index">04 / Kontak</p>
+            <h2>Yang saya pelajari di organisasi ikut menentukan cara saya membangun.</h2>
             <p className="finale-copy">
               Untuk kesempatan belajar dan diskusi seputar Informatika.
             </p>
@@ -619,16 +609,16 @@ export default function Home() {
           <div>
             <p className="section-index">Lokasi</p>
             <p className="finale-copy" style={{ marginTop: "var(--s-3)" }}>
-              Universitas Pradita · Tangerang
+              Universitas Pradita, Tangerang
               <br />
-              Informatika · Angkatan 2025
+              Informatika, Angkatan 2025
             </p>
           </div>
         </div>
 
         <div className="finale-bottom">
-          <span>SHANTITA PROMETTA · INFORMATIKA · UNIVERSITAS PRADITA</span>
-          <span>PORTOFOLIO 2026</span>
+          <span>Shantita Prometta, Informatika, Universitas Pradita</span>
+          <span>Portofolio 2026</span>
         </div>
       </footer>
 
