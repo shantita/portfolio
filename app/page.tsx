@@ -326,18 +326,17 @@ export default function Home() {
 
             <h1 className="hero-title" id="hero-title">
               <span className="line-mask">
-                <span data-hero-line>Shantita Prometta.</span>
+                <span data-hero-line>Shantita Prometta</span>
               </span>
               <span className="line-mask">
                 <span data-hero-line className="hero-role">
-                  Membangun web app dari tugas kuliah sampai dipakai harian.
+                  Mahasiswa Informatika
                 </span>
               </span>
             </h1>
 
             <p className="hero-deck" data-hero-meta>
-              Lima proyek dari mata kuliah RPL, Pemrograman Web, PBO, dan Struktur Data.
-              BudCat sudah dipakai untuk mencatat pengeluaran harian.
+              Portofolio proyek mata kuliah, pengalaman organisasi, dan kegiatan kampus.
             </p>
 
             <div className="hero-actions" data-hero-meta>
@@ -360,36 +359,20 @@ export default function Home() {
                 height={1000}
               />
             </div>
-            <div className="hero-photo-caption">
-              <span>Pradita University</span>
-            </div>
           </div>
         </div>
 
-        <div className="hero-intro-strip" data-reveal>
-          <h2>Sebelum menulis kode, saya belajar mengurus orang.</h2>
-          <div className="hero-intro-copy">
-            <p>
-              Satu tahun terakhir di dua organisasi kampus. HIMTIKA sebagai Public Relation,
-              CARAKADITA sebagai Koordinator Divisi Pelatihan.
-            </p>
-            <p>
-              Urutan halaman ini mengikuti itu. Proyek yang bisa dilihat langsung, organisasi yang
-              membentuk cara kerja, lalu keterampilan yang menyertainya.
-            </p>
-          </div>
-        </div>
       </section>
 
       {/* PROJECTS */}
       <section className="section-wrap" id="proyek" aria-labelledby="proyek-title">
         <div className="section-head" data-reveal>
           <div>
-            <p className="section-index">01 / Proyek</p>
-            <h2 id="proyek-title">Lima proyek, lima masalah berbeda.</h2>
+            <p className="section-index">01</p>
+            <h2 id="proyek-title">Proyek mata kuliah</h2>
           </div>
           <p>
-            Masing-masing menyelesaikan masalah berbeda. Yang paling jauh: BudCat, sudah dipakai
+            Lima proyek dari empat mata kuliah. BudCat yang paling berkembang dan sudah dipakai
             mencatat pengeluaran harian.
           </p>
         </div>
@@ -441,12 +424,11 @@ export default function Home() {
       <section className="section-wrap" id="organisasi" aria-labelledby="org-title">
         <div className="section-head" data-reveal>
           <div>
-            <p className="section-index">02 / Organisasi</p>
-            <h2 id="org-title">Dua organisasi, dua cara belajar memimpin.</h2>
+            <p className="section-index">02</p>
+            <h2 id="org-title">Organisasi dan kegiatan</h2>
           </div>
           <p>
-            HIMTIKA mengajarkan menyampaikan pesan ke luar. CARAKADITA mengajarkan menyusun program
-            dan menanggung hasilnya.
+            HIMTIKA di Public Relation, CARAKADITA di Koordinator Divisi Pelatihan.
           </p>
         </div>
 
@@ -555,11 +537,11 @@ export default function Home() {
       <section className="section-wrap" id="skill" aria-labelledby="skill-title">
         <div className="section-head" data-reveal>
           <div>
-            <p className="section-index">03 / Keterampilan</p>
-            <h2 id="skill-title">Alat kerja dan cara kerja.</h2>
+            <p className="section-index">03</p>
+            <h2 id="skill-title">Keterampilan</h2>
           </div>
           <p>
-            Yang saya pakai untuk membangun, dan yang saya bawa dari organisasi ke dalam tim teknis.
+            Yang saya pakai untuk membangun proyek, dan yang saya bawa dari organisasi.
           </p>
         </div>
 
@@ -595,8 +577,8 @@ export default function Home() {
       <footer className="finale" id="kontak" data-reveal>
         <div className="finale-box">
           <div>
-            <p className="section-index">04 / Kontak</p>
-            <h2>Yang saya pelajari di organisasi ikut menentukan cara saya membangun.</h2>
+            <p className="section-index">04</p>
+            <h2>Terima kasih sudah melihat.</h2>
             <p className="finale-copy">
               Untuk kesempatan belajar dan diskusi seputar Informatika.
             </p>
