@@ -8,7 +8,7 @@ const projects = [
   {
     id: "01",
     title: "BudCat",
-    category: "Aplikasi web, manajemen anggaran",
+    category: "Rekayasa Perangkat Lunak",
     description:
       "Pencatat pengeluaran mahasiswa. Autentikasi, riwayat transaksi, dan batas belanja harian yang dihitung otomatis.",
     tags: ["Next.js", "TypeScript", "Prisma", "MySQL"],
@@ -35,7 +35,7 @@ const projects = [
   {
     id: "03",
     title: "LockIn",
-    category: "Sistem informasi, full-stack",
+    category: "Pemrograman Web",
     description:
       "Sewa loker kampus: alur transaksi, data, dan antarmuka. Ditulis tanpa framework.",
     tags: ["HTML", "CSS", "JavaScript", "PHP PDO", "MySQL"],
@@ -47,7 +47,7 @@ const projects = [
   {
     id: "04",
     title: "Poker 5-Card Draw",
-    category: "Pemrograman berorientasi objek",
+    category: "Pemrograman Dasar",
     description: "Game dua pemain. Latihan pemodelan kelas, aturan permainan, dan pengujian unit.",
     tags: ["Python", "Tkinter", "17 unit test"],
     preview: "/images/preview-poker.svg",
@@ -58,7 +58,7 @@ const projects = [
   {
     id: "05",
     title: "Toko Buah Hash Table",
-    category: "Struktur data, Java",
+    category: "Pemrograman Berorientasi Objek",
     description: "Simulator hash table dengan separate chaining dan penyimpanan SQLite.",
     tags: ["Java", "JavaFX", "SQLite"],
     preview: "/images/preview-tokobuah.svg",
