@@ -171,7 +171,7 @@ const softSkills = [
   { name: "Kepemimpinan", note: "3 seminar sebagai pelaksana" },
   { name: "Manajemen acara", note: "panitia APNG Camp" },
   { name: "Komunikasi publik", note: "Public Relation HIMTIKA" },
-  { name: "Penyusunan materi", note: "Divisi Pelatihan CARAKADITA" },
+  { name: "Penyusunan materi", note: "CARAKADITA" },
   { name: "Kolaborasi tim", note: "kerja lintas divisi" },
   { name: "Dokumentasi", note: "laporan & arsip kegiatan" },
   { name: "Administrasi", note: "Unit Kerja Sama Internasional" },
@@ -182,6 +182,24 @@ export default function Home() {
   const root = useRef<HTMLElement>(null);
   const [lightbox, setLightbox] = useState<number | null>(null);
   const [activeOrg, setActiveOrg] = useState(0);
+  const [theme, setTheme] = useState<"dark" | "light">("dark");
+
+  // Sync React state with the theme the inline script already applied.
+  useEffect(() => {
+    const current = document.documentElement.dataset.theme;
+    setTheme(current === "light" ? "light" : "dark");
+  }, []);
+
+  const toggleTheme = () => {
+    const next = theme === "dark" ? "light" : "dark";
+    setTheme(next);
+    document.documentElement.dataset.theme = next;
+    try {
+      localStorage.setItem("theme", next);
+    } catch {
+      /* private mode: ignore */
+    }
+  };
 
   useEffect(() => {
     gsap.registerPlugin(ScrollTrigger);
@@ -304,14 +322,25 @@ export default function Home() {
             <a href="#skill">Keterampilan</a>
             <a href="#kontak">Kontak</a>
           </nav>
-          <a
-            className="nav-contact"
-            href="https://github.com/shantita"
-            target="_blank"
-            rel="noreferrer"
-          >
-            GitHub ↗
-          </a>
+          <div className="topbar-actions">
+            <button
+              type="button"
+              className="theme-toggle"
+              onClick={toggleTheme}
+              aria-label={`Ganti ke mode ${theme === "dark" ? "terang" : "gelap"}`}
+              title={`Mode ${theme === "dark" ? "terang" : "gelap"}`}
+            >
+              <span aria-hidden="true">{theme === "dark" ? "☀" : "☾"}</span>
+            </button>
+            <a
+              className="nav-contact"
+              href="https://github.com/shantita"
+              target="_blank"
+              rel="noreferrer"
+            >
+              GitHub ↗
+            </a>
+          </div>
         </div>
         <div className="scroll-progress" aria-hidden="true" />
       </header>
