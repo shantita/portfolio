@@ -150,7 +150,7 @@ const gallery = [
   {
     src: "/images/mentor-pkkmb.jpg",
     title: "PKKMB 2026, Mentor Prodi Informatika",
-    meta: "Mentor · Pradita University",
+    meta: "Mentor · Universitas Pradita",
     pos: "50% 78%",
     span: "half",
   },
